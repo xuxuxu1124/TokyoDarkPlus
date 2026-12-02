@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local M = {}
 
 local mapping = {
@@ -21,8 +22,8 @@ function M.generate(colors, groups, opts)
   local lines = {
     ([[
 hi clear
-let g:colors_name = "tokyonight-%s"
-  ]]):format(colors._style),
+let g:colors_name = "%s"
+  ]]):format(colors._colorscheme or ("tokyonight-" .. colors._style)),
   }
 
   groups = vim.deepcopy(groups)

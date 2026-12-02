@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local Util = require("tokyonight.util")
 
 local M = {}
@@ -57,12 +58,13 @@ M.extras = {
 }
 
 ---@param names string[]?
-function M.setup(names)
+---@param personal? boolean
+function M.setup(names, personal)
   local tokyonight = require("tokyonight.theme")
   vim.o.background = "dark"
 
   -- map of style to style name
-  local styles = {
+  local styles = personal and { personal = "" } or {
     storm = " Storm",
     night = "",
     day = " Day",
@@ -79,24 +81,31 @@ function M.setup(names)
     local info = M.extras[extra]
     local plugin = require("tokyonight.extra." .. extra)
     for style, style_name in pairs(styles) do
-      local colors, groups, opts = tokyonight.setup({ style = style, plugins = { all = true } })
+      local colors, groups, opts = tokyonight.setup({ style = style, plugins = { all = true }, cache = not personal })
+      local basename = personal and "personal-blue-dark" or ("tokyonight" .. (info.sep or "_") .. style)
       local fname = extra
         .. (info.subdir and "/" .. info.subdir .. "/" or "")
-        .. "/tokyonight"
-        .. (info.sep or "_")
-        .. style
+        .. "/"
+        .. basename
         .. "."
         .. info.ext
       fname = string.gsub(fname, "%.$", "") -- remove trailing dot when no extension
-      colors["_upstream_url"] = "https://github.com/folke/tokyonight.nvim/raw/main/extras/" .. fname
-      colors["_style_name"] = "Tokyo Night" .. style_name
-      colors["_name"] = "tokyonight_" .. style
+      local repo = personal and "xuxuxu1124/personal-blue-dark-tokyonight" or "folke/tokyonight.nvim"
+      colors["_upstream_url"] = "https://github.com/" .. repo .. "/raw/main/extras/" .. fname
+      colors["_style_name"] = personal and "Personal Blue Dark" or ("Tokyo Night" .. style_name)
+      colors["_name"] = personal and "personal_blue_dark" or ("tokyonight_" .. style)
+      colors["_colorscheme"] = personal and "personal-blue-dark" or nil
       colors["_style"] = style
       print("[write] " .. fname)
       Util.write("extras/" .. fname, plugin.generate(colors, groups, opts))
     end
   end
 end
-M.setup(arg)
+local args = vim.deepcopy(arg or {})
+local personal = args[1] == "--personal"
+if personal then
+  table.remove(args, 1)
+end
+M.setup(args, personal)
 
 return M

@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local util = require("tokyonight.util")
 
 local M = {}
@@ -107,6 +108,9 @@ quote_x.dim=true
     colors
   )
 
+  if colors._colorscheme then
+    aerc = aerc:gsub("tokyonight%-xxx%.ini", colors._colorscheme .. ".ini")
+  end
   return aerc
 end
 

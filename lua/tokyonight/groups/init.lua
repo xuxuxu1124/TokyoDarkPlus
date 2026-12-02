@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local Config = require("tokyonight.config")
 local Util = require("tokyonight.util")
 
@@ -160,6 +161,9 @@ function M.setup(colors, opts)
     if opts.cache then
       Util.cache.write(cache_key, { groups = ret, inputs = inputs })
     end
+  end
+  if opts.style == "personal" then
+    require("tokyonight.personal").apply_highlights(ret)
   end
   opts.on_highlights(ret, colors)
 

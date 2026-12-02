@@ -1,0 +1,16 @@
+assistant-output-color: "#D4D4D4"
+
+# see the aider extra README for more information about setting the `code-theme`
+# https://github.com/folke/tokyonight.nvim/blob/extras/aider/README.md
+# code-theme: personal-blue-dark
+
+completion-menu-color: "#D4D4D4"
+completion-menu-bg-color: "#06080C"
+completion-menu-current-color: "#D4D4D4"
+completion-menu-current-bg-color: "#07090D"
+
+tool-error-color: "#db4b4b"
+tool-output-color: "#007FD4"
+tool-warning-color: "#e0af68"
+
+user-input-color: "#9ece6a"

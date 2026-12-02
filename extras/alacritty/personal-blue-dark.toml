@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# TokyoNight Alacritty Colors
+# Theme: Personal Blue Dark
+# Upstream: https://github.com/xuxuxu1124/personal-blue-dark-tokyonight/raw/main/extras/alacritty/personal-blue-dark.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#090B10'
+foreground = '#D4D4D4'
+
+# Normal colors
+[colors.normal]
+black = '#07090d'
+red = '#f7768e'
+green = '#9ece6a'
+yellow = '#e0af68'
+blue = '#007FD4'
+magenta = '#bb9af7'
+cyan = '#7dcfff'
+white = '#CCCCCC'
+
+# Bright colors
+[colors.bright]
+black = '#414868'
+red = '#ff899d'
+green = '#9fe044'
+yellow = '#faba4a'
+blue = '#008ce9'
+magenta = '#c7a9ff'
+cyan = '#a4daff'
+white = '#D4D4D4'

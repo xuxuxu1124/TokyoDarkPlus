@@ -1,0 +1,36 @@
+style:
+  name: personal_blue_dark
+  body:
+    fgColor: '#D4D4D4'
+    bgColor: '#06080C'
+    secondaryTextColor: '#CCCCCC'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#3b4261'
+  stat_table:
+    keyFgColor: '#e0af68'
+    valueFgColor: '#D4D4D4'
+    logoColor: '#e0af68'
+  proc_table:
+    fgColor: '#007FD4'
+    fgWarning: '#e0af68'
+    fgPending: '#545c7e'
+    fgCompleted: '#9ece6a'
+    fgError: '#db4b4b'
+    headerFgColor: '#D4D4D4'
+  help:
+    fgColor: '#2ac3de'
+    keyColor: '#D4D4D4'
+    hlColor: '#9ece6a'
+    categoryFgColor: '#89ddff'
+  dialog:
+    fgColor: '#2ac3de'
+    bgColor: '#07090d'
+    contrastBgColor: '#090B10'
+    attentionBgColor: '#db4b4b'
+    buttonFgColor: '#07090d'
+    buttonBgColor: '#07090D'
+    buttonFocusFgColor: '#07090d'
+    buttonFocusBgColor: '#007FD4'
+    labelFgColor: '#e0af68'
+    fieldFgColor: '#07090d'
+    fieldBgColor: '#394b70'

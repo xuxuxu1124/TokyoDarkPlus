@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local util = require("tokyonight.util")
 
 local M = {}
@@ -8,6 +9,10 @@ function M.generate(colors)
   colors.warning_bg = util.blend_bg(colors.warning, 0.1)
   colors.info_bg = util.blend_bg(colors.info, 0.1)
   local sublime = util.template(M.template, colors)
+  if colors._colorscheme then
+    sublime = sublime:gsub("<string>TokyoNight</string>", "<string>" .. colors._style_name .. "</string>")
+    sublime = sublime:gsub("<string>enki%.theme%.tokyo</string>", "<string>" .. colors._colorscheme .. "</string>")
+  end
   return sublime
 end
 

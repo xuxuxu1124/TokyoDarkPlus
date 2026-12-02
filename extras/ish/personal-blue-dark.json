@@ -1,0 +1,28 @@
+{
+  "name": "Personal Blue Dark",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#090B10",
+    "colorPaletteOverrides": [
+      "#07090d",
+      "#f7768e",
+      "#9ece6a",
+      "#e0af68",
+      "#007FD4",
+      "#bb9af7",
+      "#7dcfff",
+      "#CCCCCC",
+      "#414868",
+      "#ff899d",
+      "#9fe044",
+      "#faba4a",
+      "#008ce9",
+      "#c7a9ff",
+      "#a4daff",
+      "#D4D4D4",
+    ],
+    "cursorColor": "#D4D4D4",
+    "foregroundColor": "#D4D4D4"
+  }
+}
+

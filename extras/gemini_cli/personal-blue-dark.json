@@ -1,0 +1,40 @@
+{
+  "name": "Personal Blue Dark",
+  "type": "custom",
+  "text": {
+    "primary": "#D4D4D4",
+    "secondary": "#CCCCCC",
+    "response": "#D4D4D4"
+  },
+  "background": {
+    "primary": "#090B10",
+    "diff": {
+      "added": "#173239",
+      "removed": "#3e1b1f"
+    }
+  },
+  "border": {
+    "default": "#07090D",
+    "focused": "#007FD4"
+  },
+  "ui": {
+    "comment": "#509a4a",
+    "symbol": "#CCCCCC",
+    "gradient": ["#007FD4", "#bb9af7", "#7dcfff"]
+  },
+  "Background": "#090B10",
+  "Foreground": "#D4D4D4",
+  "LightBlue": "#2ac3de",
+  "AccentBlue": "#bb9af7",
+  "AccentPurple": "#9d7cd8",
+  "AccentCyan": "#7dcfff",
+  "AccentGreen": "#ff9e64",
+  "AccentYellow": "#9ece6a",
+  "AccentRed": "#f7768e",
+  "DiffAdded": "#173239",
+  "DiffRemoved": "#3e1b1f",
+  "Comment": "#509a4a",
+  "Gray": "#CCCCCC",
+  "DarkGray": "#06080C",
+  "GradientColors": ["#007FD4", "#bb9af7", "#7dcfff"]
+}

@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local M = {}
 
 ---@param opts? tokyonight.Config
@@ -13,7 +14,7 @@ function M.setup(opts)
   end
 
   vim.o.termguicolors = true
-  vim.g.colors_name = "tokyonight-" .. opts.style
+  vim.g.colors_name = opts.style == "personal" and "personal-blue-dark" or ("tokyonight-" .. opts.style)
 
   for group, hl in pairs(groups) do
     hl = type(hl) == "string" and { link = hl } or hl

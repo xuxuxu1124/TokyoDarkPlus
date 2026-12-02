@@ -1,0 +1,17 @@
+# TokyoNight colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#06080C"
+    foreground = "#D4D4D4"
+    frame_color = "#D4D4D4"
+
+[urgency_normal]
+    background = "#090B10"
+    foreground = "#D4D4D4"
+    frame_color = "#D4D4D4"
+
+[urgency_critical]
+    background = "#07090D"
+    foreground = "#db4b4b"
+    frame_color = "#db4b4b"

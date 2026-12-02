@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local Util = require("tokyonight.util")
 
 local M = {}
@@ -97,6 +98,9 @@ function M.setup(opts)
     white_bright   = colors.fg,
   }
 
+  if opts.style == "personal" then
+    require("tokyonight.personal").apply_colors(colors)
+  end
   opts.on_colors(colors)
 
   return colors, opts

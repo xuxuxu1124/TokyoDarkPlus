@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Personal Blue Dark",
+  "colors": {
+    "accent": "#007FD4",
+    "border": "#007FD4",
+    "borderAccent": "#7dcfff",
+    "borderMuted": "#07090d",
+    "success": "#73daca",
+    "error": "#db4b4b",
+    "warning": "#e0af68",
+    "muted": "#CCCCCC",
+    "dim": "#737aa2",
+    "text": "",
+    "thinkingText": "#509a4a",
+
+    "selectedBg": "#264F78",
+    "userMessageBg": "#06080C",
+    "userMessageText": "",
+    "customMessageBg": "#06080C",
+    "customMessageText": "",
+    "customMessageLabel": "#9d7cd8",
+    "toolPendingBg": "#07090D",
+    "toolSuccessBg": "#07090D",
+    "toolErrorBg": "#140e13",
+    "toolTitle": "",
+    "toolOutput": "#CCCCCC",
+
+    "mdHeading": "#007FD4",
+    "mdLink": "#1abc9c",
+    "mdLinkUrl": "#509a4a",
+    "mdCode": "#007FD4",
+    "mdCodeBlock": "#06080C",
+    "mdCodeBlockBorder": "#509a4a",
+    "mdQuote": "#509a4a",
+    "mdQuoteBorder": "#509a4a",
+    "mdHr": "#ff9e64",
+    "mdListBullet": "#ff9e64",
+
+    "toolDiffAdded": "#173239",
+    "toolDiffRemoved": "#3e1b1f",
+    "toolDiffContext": "#394b70",
+
+    "syntaxComment": "#509a4a",
+    "syntaxKeyword": "#9d7cd8",
+    "syntaxFunction": "#007FD4",
+    "syntaxVariable": "#D4D4D4",
+    "syntaxString": "#9ece6a",
+    "syntaxNumber": "#ff9e64",
+    "syntaxType": "#2ac3de",
+    "syntaxOperator": "#89ddff",
+    "syntaxPunctuation": "#89ddff",
+
+    "thinkingOff": "#545c7e",
+    "thinkingMinimal": "#737aa2",
+    "thinkingLow": "#394b70",
+    "thinkingMedium": "#007FD4",
+    "thinkingHigh": "#bb9af7",
+    "thinkingXhigh": "#9d7cd8",
+
+    "bashMode": "#ff9e64"
+  }
+}

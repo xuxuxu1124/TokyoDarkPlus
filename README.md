@@ -1,5 +1,7 @@
 # 🏙 Tokyo Night
 
+This fork adds [Personal Blue Dark](PERSONAL-THEME.md) as a separate theme and includes its generated configuration files in `extras/`.
+
 A dark and light [Neovim](https://github.com/neovim/neovim) theme written in
 [Lua](https://www.lua.org) ported from the [Visual Studio Code
 TokyoNight](https://github.com/enkia/tokyo-night-vscode-theme) theme. Includes

@@ -1,0 +1,45 @@
+[colors]
+foreground = "#D4D4D4"
+background = "#090B10"
+cursor_bg = "#D4D4D4"
+cursor_border = "#D4D4D4"
+cursor_fg = "#090B10"
+selection_bg = "#264F78"
+selection_fg = "#D4D4D4"
+split = "#007FD4"
+compose_cursor = "#ff9e64"
+scrollbar_thumb = "#07090D"
+
+ansi = ["#07090d", "#f7768e", "#9ece6a", "#e0af68", "#007FD4", "#bb9af7", "#7dcfff", "#CCCCCC"]
+brights = ["#414868", "#ff899d", "#9fe044", "#faba4a", "#008ce9", "#c7a9ff", "#a4daff", "#D4D4D4"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#06080C"
+background = "#090B10"
+
+[colors.tab_bar.active_tab]
+fg_color = "#06080C"
+bg_color = "#007FD4"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#545c7e"
+bg_color = "#07090D"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#007FD4"
+bg_color = "#07090D"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#007FD4"
+bg_color = "#090B10"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#007FD4"
+bg_color = "#090B10"
+
+[metadata]
+aliases = []
+author = "folke"
+name = "personal_blue_dark"

@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local util = require("tokyonight.util")
 
 local M = {}
@@ -20,8 +21,8 @@ function M.generate(colors, _, opts)
   local c = colors
   local ret = vim.json.encode({
     shiki = opts.style ~= "day" and "tokyo-night" or nil,
-    name = "Tokyo Night " .. opts.style:gsub("^%l", string.upper),
-    id = "tokyonight-" .. opts.style,
+    name = colors._colorscheme and colors._style_name or ("Tokyo Night " .. opts.style:gsub("^%l", string.upper)),
+    id = colors._colorscheme or ("tokyonight-" .. opts.style),
 
     -- base colors
     fg = c.fg,

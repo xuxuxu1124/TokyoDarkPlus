@@ -1,0 +1,162 @@
+{
+  "accent": "#ff9e64",
+  "bg": "#090B10",
+  "border": "#007FD4",
+  "borderTitle": {
+    "bold": true,
+    "fg": "#007FD4"
+  },
+  "code": {
+    "bg": "#06080C-1"
+  },
+  "comment": {
+    "fg": "#509a4a",
+    "italic": true
+  },
+  "delim": {
+    "fg": "#89ddff"
+  },
+  "diffAdd": {
+    "bg": "#173239"
+  },
+  "diffContext": {
+    "bg": "#10151e"
+  },
+  "diffDel": {
+    "bg": "#3e1b1f"
+  },
+  "divider": "#007FD4",
+  "error": "#db4b4b",
+  "fg": "#D4D4D4",
+  "gutter": "#3b4261",
+  "highlight": {
+    "bg": "#07090D",
+    "fg": "#D4D4D4"
+  },
+  "id": "personal-blue-dark",
+  "info": "#0db9d7",
+  "mdCode": {
+    "bg": "#414868",
+    "fg": "#007FD4"
+  },
+  "mdCodeBlock": {
+    "bg": "#06080C-1",
+    "fg": "#D4D4D4"
+  },
+  "mdHeading": {
+    "bg": "#081724",
+    "bold": true,
+    "fg": "#007FD4"
+  },
+  "mdHeading1": {
+    "bg": "#081724",
+    "bold": true,
+    "fg": "#007FD4"
+  },
+  "mdHeading2": {
+    "bg": "#1f1b19",
+    "bold": true,
+    "fg": "#e0af68"
+  },
+  "mdHeading3": {
+    "bg": "#181f19",
+    "bold": true,
+    "fg": "#9ece6a"
+  },
+  "mdHeading4": {
+    "bg": "#0b1d1e",
+    "bold": true,
+    "fg": "#1abc9c"
+  },
+  "mdHeading5": {
+    "bg": "#1b1927",
+    "bold": true,
+    "fg": "#bb9af7"
+  },
+  "mdHeading6": {
+    "bg": "#181624",
+    "bold": true,
+    "fg": "#9d7cd8"
+  },
+  "mdHr": {
+    "bold": true,
+    "fg": "#ff9e64"
+  },
+  "mdLink": {
+    "fg": "#1abc9c",
+    "underline": true
+  },
+  "mdListBullet": {
+    "fg": "#ff9e64"
+  },
+  "mdListChecked": {
+    "fg": "#73daca"
+  },
+  "mdListUnchecked": {
+    "fg": "#007FD4"
+  },
+  "mdQuote": {
+    "fg": "#509a4a",
+    "italic": false
+  },
+  "mdTable": "#ff9e64",
+  "mdTag": {
+    "fg": "#f7768e"
+  },
+  "mdTagDelimiter": {
+    "fg": "#2ac3de"
+  },
+  "muted": "#545c7e",
+  "name": "Personal Blue Dark",
+  "overlay": {
+    "bg": "#06080C",
+    "fg": "#D4D4D4"
+  },
+  "primary": "#007FD4",
+  "quiet": {
+    "dim": true,
+    "fg": "#545c7e",
+    "italic": true
+  },
+  "selection": {
+    "bg": "#264F78"
+  },
+  "shiki": "tokyo-night",
+  "success": "#1abc9c",
+  "syntaxBoolean": {
+    "fg": "#2ac3de"
+  },
+  "syntaxBracket": {
+    "fg": "#CCCCCC"
+  },
+  "syntaxConstant": {
+    "fg": "#9d7cd8"
+  },
+  "syntaxDelimiter": {
+    "fg": "#89ddff"
+  },
+  "syntaxField": {
+    "fg": "inherit"
+  },
+  "syntaxFunction": {
+    "fg": "#007FD4"
+  },
+  "syntaxNumber": {
+    "fg": "#ff9e64"
+  },
+  "syntaxSpecial": {
+    "fg": "#2ac3de"
+  },
+  "syntaxString": {
+    "fg": "#9ece6a"
+  },
+  "title": {
+    "bold": true,
+    "fg": "#007FD4"
+  },
+  "ui": {
+    "bg": "#06080C",
+    "fg": "#D4D4D4"
+  },
+  "warn": "#e0af68"
+}

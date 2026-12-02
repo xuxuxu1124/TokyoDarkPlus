@@ -1,3 +1,4 @@
+-- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
 local util = require("tokyonight.util")
 
 local M = {}
@@ -79,6 +80,9 @@ function M.generate(colors)
     colors
   )
 
+  if colors._colorscheme then
+    tailwindv4 = tailwindv4:gsub("tokyonight%-" .. colors._style .. "%-", colors._colorscheme .. "-")
+  end
   return tailwindv4
 end
 

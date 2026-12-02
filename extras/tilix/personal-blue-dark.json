@@ -1,0 +1,26 @@
+{
+    "name": "Personal Blue Dark",
+    "comment": "",
+    "use-theme-colors": false,
+    "foreground-color": "#D4D4D4",
+    "background-color": "#090B10",
+    "palette": [
+        "#07090d",
+        "#f7768e",
+        "#9ece6a",
+        "#e0af68",
+        "#007FD4",
+        "#bb9af7",
+        "#7dcfff",
+        "#CCCCCC",
+        "#414868",
+        "#f7768e",
+        "#9ece6a",
+        "#e0af68",
+        "#007FD4",
+        "#bb9af7",
+        "#7dcfff",
+        "#D4D4D4"
+    ]
+}
+  
