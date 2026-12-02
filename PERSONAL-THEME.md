@@ -14,6 +14,17 @@ colorscheme personal-blue-dark
 
 在 [extras/](extras/) 中打开对应的软件目录，选择文件名带 `personal-blue-dark` 的配置。Windows Terminal、WezTerm、Ghostty、OpenCode 等软件使用各自的配置格式。Neovim 的编辑器和代码颜色会按这份个人配色表映射。配色表没有定义的 ANSI 颜色、诊断和 Git 状态颜色沿用 Storm。注释的透明度在导出时会与编辑区背景混合成六位色值。
 
+## Codex CLI 和 ChatGPT 桌面端
+
+| 客户端 | 主题文件 | 使用方式 |
+| --- | --- | --- |
+| Codex CLI | [personal-blue-dark.tmTheme](extras/codex_cli/personal-blue-dark.tmTheme) | 保存到 `$CODEX_HOME/themes/`（默认 `~/.codex/themes/`），在 CLI 里运行 `/theme`，选 `personal-blue-dark`。 |
+| ChatGPT 桌面端 | [personal-blue-dark.txt](extras/chatgpt_desktop/personal-blue-dark.txt) | 复制整行（包括 `codex-theme-v1:`），在 **设置 → 外观 → 导入主题** 中粘贴并导入。 |
+
+Codex CLI 主题控制代码块和 diff 的高亮，整个终端窗口的背景由宿主终端控制。半透明注释色与编辑器底色混合为六位色值。桌面端导入串设置深色外观、背景、前景和强调色，代码高亮选用内置 **VS Code Plus**，保持默认字体。两份适配都从上面的个人配色表读取颜色。
+
+官方说明见 [Codex CLI 主题](https://learn.chatgpt.com/docs/cli-customization#syntax-highlighting-and-themes) 和 [ChatGPT 桌面端外观](https://learn.chatgpt.com/docs/app/settings#appearance)。
+
 ## 更新颜色
 
 修改 [personal/palette.json](personal/palette.json)，再在仓库根目录运行：
@@ -22,6 +33,15 @@ colorscheme personal-blue-dark
 ./scripts/build --personal
 ```
 
-可以在 `--personal` 后面指定导出目标，如 `windows_terminal`。VS Code 版是独立维护的 VSIX，适配目标清单见 [导出入口](lua/tokyonight/extra/init.lua)。
+可以在 `--personal` 后面指定导出目标，如 `windows_terminal`。
+
+重新生成 Codex CLI 和 ChatGPT 桌面端主题需要 Node.js。
+
+```sh
+node scripts/build-openai-themes.mjs
+node scripts/build-openai-themes.mjs --check
+```
+
+VS Code 版是独立维护的 VSIX，适配目标清单见 [导出入口](lua/tokyonight/extra/init.lua)。
 
 上游项目与本 Fork 的改动遵循 [Apache 2.0 许可证](LICENSE)。修改过的上游 Lua 文件在文件头注明。

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key><string>Personal Blue Dark</string>
+  <key>settings</key>
+  <array>
+    <dict><key>settings</key><dict>
+      <key>background</key><string>#090B10</string>
+      <key>foreground</key><string>#D4D4D4</string>
+      <key>caret</key><string>#D4D4D4</string>
+      <key>selection</key><string>#264F78</string>
+      <key>selectionForeground</key><string>#D4D4D4</string>
+      <key>lineHighlight</key><string>#07090D</string>
+    </dict></dict>
+    <dict>
+      <key>name</key><string>Embedded text</string>
+      <key>scope</key><string>meta.embedded, keyword.operator, punctuation</string>
+      <key>settings</key><dict><key>foreground</key><string>#D4D4D4</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Keywords</string>
+      <key>scope</key><string>keyword, keyword.other, storage, constant.language</string>
+      <key>settings</key><dict><key>foreground</key><string>#569CD6</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Control flow</string>
+      <key>scope</key><string>keyword.control, keyword.operator.new, keyword.operator.delete</string>
+      <key>settings</key><dict><key>foreground</key><string>#C586C0</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Types</string>
+      <key>scope</key><string>entity.name.type, entity.name.class, entity.name.namespace, support.class, support.type, storage.type.cs</string>
+      <key>settings</key><dict><key>foreground</key><string>#4EC9B0</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Variables and attributes</string>
+      <key>scope</key><string>variable, entity.name.variable, entity.other.attribute-name, support.variable, support.type.property-name, meta.object-literal.key</string>
+      <key>settings</key><dict><key>foreground</key><string>#9CDCFE</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Constants</string>
+      <key>scope</key><string>variable.other.constant, variable.other.enummember, constant.other</string>
+      <key>settings</key><dict><key>foreground</key><string>#4FC1FF</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Numbers</string>
+      <key>scope</key><string>constant.numeric</string>
+      <key>settings</key><dict><key>foreground</key><string>#B5CEA8</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Functions</string>
+      <key>scope</key><string>entity.name.function, support.function, variable.function</string>
+      <key>settings</key><dict><key>foreground</key><string>#DCDCAA</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Strings</string>
+      <key>scope</key><string>string, markup.inline.raw</string>
+      <key>settings</key><dict><key>foreground</key><string>#CE9178</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Comments</string>
+      <key>scope</key><string>comment, punctuation.definition.comment</string>
+      <key>settings</key><dict><key>foreground</key><string>#509A4A</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Diff additions</string>
+      <key>scope</key><string>markup.inserted, meta.diff.range</string>
+      <key>settings</key><dict><key>foreground</key><string>#9ECE6A</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Diff removals</string>
+      <key>scope</key><string>markup.deleted</string>
+      <key>settings</key><dict><key>foreground</key><string>#F7768E</string></dict>
+    </dict>
+  </array>
+</dict>
+</plist>
