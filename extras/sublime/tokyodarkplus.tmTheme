@@ -6,9 +6,9 @@
 	<key>colorSpaceName</key>
 	<string>sRGB</string>
 	<key>name</key>
-	<string>Personal Blue Dark</string>
+	<string>TokyoDarkPlus</string>
 	<key>semanticClass</key>
-	<string>personal-blue-dark</string>
+	<string>tokyodarkplus</string>
 	<key>settings</key>
 	<array>
 		<dict>

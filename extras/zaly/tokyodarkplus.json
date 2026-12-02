@@ -33,7 +33,7 @@
     "bg": "#07090D",
     "fg": "#D4D4D4"
   },
-  "id": "personal-blue-dark",
+  "id": "tokyodarkplus",
   "info": "#0db9d7",
   "mdCode": {
     "bg": "#414868",
@@ -107,7 +107,7 @@
     "fg": "#2ac3de"
   },
   "muted": "#545c7e",
-  "name": "Personal Blue Dark",
+  "name": "TokyoDarkPlus",
   "overlay": {
     "bg": "#06080C",
     "fg": "#D4D4D4"

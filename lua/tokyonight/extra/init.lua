@@ -1,4 +1,4 @@
--- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
+-- Modified for TokyoDarkPlus. See PERSONAL-THEME.md.
 local Util = require("tokyonight.util")
 
 local M = {}
@@ -82,7 +82,7 @@ function M.setup(names, personal)
     local plugin = require("tokyonight.extra." .. extra)
     for style, style_name in pairs(styles) do
       local colors, groups, opts = tokyonight.setup({ style = style, plugins = { all = true }, cache = not personal })
-      local basename = personal and "personal-blue-dark" or ("tokyonight" .. (info.sep or "_") .. style)
+      local basename = personal and "tokyodarkplus" or ("tokyonight" .. (info.sep or "_") .. style)
       local fname = extra
         .. (info.subdir and "/" .. info.subdir .. "/" or "")
         .. "/"
@@ -90,11 +90,11 @@ function M.setup(names, personal)
         .. "."
         .. info.ext
       fname = string.gsub(fname, "%.$", "") -- remove trailing dot when no extension
-      local repo = personal and "xuxuxu1124/personal-blue-dark-tokyonight" or "folke/tokyonight.nvim"
+      local repo = personal and "xuxuxu1124/TokyoDarkPlus" or "folke/tokyonight.nvim"
       colors["_upstream_url"] = "https://github.com/" .. repo .. "/raw/main/extras/" .. fname
-      colors["_style_name"] = personal and "Personal Blue Dark" or ("Tokyo Night" .. style_name)
-      colors["_name"] = personal and "personal_blue_dark" or ("tokyonight_" .. style)
-      colors["_colorscheme"] = personal and "personal-blue-dark" or nil
+      colors["_style_name"] = personal and "TokyoDarkPlus" or ("Tokyo Night" .. style_name)
+      colors["_name"] = personal and "tokyodarkplus" or ("tokyonight_" .. style)
+      colors["_colorscheme"] = personal and "tokyodarkplus" or nil
       colors["_style"] = style
       print("[write] " .. fname)
       Util.write("extras/" .. fname, plugin.generate(colors, groups, opts))

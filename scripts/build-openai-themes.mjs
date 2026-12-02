@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
 const palette = JSON.parse(await readFile(new URL('personal/palette.json', root), 'utf8'));
 const { interface: ui, syntax } = palette;
-const name = 'Personal Blue Dark';
+const name = 'TokyoDarkPlus';
 const diff = { diffAdded: '#9ECE6A', diffRemoved: '#F7768E', skill: syntax.controlFlow };
 
 for (const [role, color] of Object.entries({ ...ui, ...syntax })) {
@@ -88,8 +88,8 @@ const desktopTheme = {
 };
 
 const outputs = [
-  ['extras/codex_cli/personal-blue-dark.tmTheme', cliTheme],
-  ['extras/chatgpt_desktop/personal-blue-dark.txt', 'codex-theme-v1:' + JSON.stringify(desktopTheme) + '\n'],
+  ['extras/codex_cli/tokyodarkplus.tmTheme', cliTheme],
+  ['extras/chatgpt_desktop/tokyodarkplus.txt', 'codex-theme-v1:' + JSON.stringify(desktopTheme) + '\n'],
 ];
 
 const check = process.argv.includes('--check');

@@ -1,4 +1,4 @@
--- Modified for Personal Blue Dark. See PERSONAL-THEME.md.
+-- Modified for TokyoDarkPlus. See PERSONAL-THEME.md.
 local util = require("tokyonight.util")
 
 local M = {}

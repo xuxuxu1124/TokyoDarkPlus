@@ -1,4 +1,4 @@
-# Personal Blue Dark
+# TokyoDarkPlus
 
 这套配色来自我日常用的 VS Code 外观。蓝黑背景和 Dark+ 文本、代码色记录在 [个人配色表](personal/palette.json)。这个 Fork 保留了 [TokyoNight](https://github.com/folke/tokyonight.nvim) 的主题和导出模板，并新增了独立的 `personal` 配色。
 
@@ -7,19 +7,19 @@
 安装本 Fork 后，在 Neovim 中启用：
 
 ```vim
-colorscheme personal-blue-dark
+colorscheme tokyodarkplus
 ```
 
 ## 其他软件
 
-在 [extras/](extras/) 中打开对应的软件目录，选择文件名带 `personal-blue-dark` 的配置。Windows Terminal、WezTerm、Ghostty、OpenCode 等软件使用各自的配置格式。Neovim 的编辑器和代码颜色会按这份个人配色表映射。配色表没有定义的 ANSI 颜色、诊断和 Git 状态颜色沿用 Storm。注释的透明度在导出时会与编辑区背景混合成六位色值。
+在 [extras/](extras/) 中打开对应的软件目录，选择文件名带 `tokyodarkplus` 的配置。Windows Terminal、WezTerm、Ghostty、OpenCode 等软件使用各自的配置格式。Neovim 的编辑器和代码颜色会按这份个人配色表映射。配色表没有定义的 ANSI 颜色、诊断和 Git 状态颜色沿用 Storm。注释的透明度在导出时会与编辑区背景混合成六位色值。
 
 ## Codex CLI 和 ChatGPT 桌面端
 
 | 客户端 | 主题文件 | 使用方式 |
 | --- | --- | --- |
-| Codex CLI | [personal-blue-dark.tmTheme](extras/codex_cli/personal-blue-dark.tmTheme) | 保存到 `$CODEX_HOME/themes/`（默认 `~/.codex/themes/`），在 CLI 里运行 `/theme`，选 `personal-blue-dark`。 |
-| ChatGPT 桌面端 | [personal-blue-dark.txt](extras/chatgpt_desktop/personal-blue-dark.txt) | 复制整行（包括 `codex-theme-v1:`），在 **设置 → 外观 → 导入主题** 中粘贴并导入。 |
+| Codex CLI | [tokyodarkplus.tmTheme](extras/codex_cli/tokyodarkplus.tmTheme) | 保存到 `$CODEX_HOME/themes/`（默认 `~/.codex/themes/`），在 CLI 里运行 `/theme`，选 `tokyodarkplus`。 |
+| ChatGPT 桌面端 | [tokyodarkplus.txt](extras/chatgpt_desktop/tokyodarkplus.txt) | 复制整行（包括 `codex-theme-v1:`），在 **设置 → 外观 → 导入主题** 中粘贴并导入。 |
 
 Codex CLI 主题控制代码块和 diff 的高亮，整个终端窗口的背景由宿主终端控制。半透明注释色与编辑器底色混合为六位色值。桌面端导入串设置深色外观、背景、前景和强调色，代码高亮选用内置 **VS Code Plus**，保持默认字体。两份适配都从上面的个人配色表读取颜色。
 

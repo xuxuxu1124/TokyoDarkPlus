@@ -1,6 +1,6 @@
 local colors = {
-  _colorscheme = "personal-blue-dark",
-  _name = "personal_blue_dark",
+  _colorscheme = "tokyodarkplus",
+  _name = "tokyodarkplus",
   _style = "personal",
   bg = "#090B10",
   bg_dark = "#06080C",

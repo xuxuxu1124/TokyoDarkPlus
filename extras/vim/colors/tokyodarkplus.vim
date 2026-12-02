@@ -1,5 +1,5 @@
 hi clear
-let g:colors_name = "personal-blue-dark"
+let g:colors_name = "tokyodarkplus"
   
 hi ALEErrorSign guibg=NONE guifg=#db4b4b
 hi ALEWarningSign guibg=NONE guifg=#e0af68

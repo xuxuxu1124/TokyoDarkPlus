@@ -3,7 +3,7 @@
 // https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
 
 themes {
-    personal_blue_dark {
+    tokyodarkplus {
         fg "#D4D4D4"
         bg "#07090D"
         // Black should match the terminal background color
