@@ -14,6 +14,14 @@ colorscheme tokyodarkplus
 
 在 [extras/](extras/) 中打开对应的软件目录，选择文件名带 `tokyodarkplus` 的配置。Windows Terminal、WezTerm、Ghostty、OpenCode 等软件使用各自的配置格式。Neovim 的编辑器和代码颜色会按这份个人配色表映射。配色表没有定义的 ANSI 颜色、诊断和 Git 状态颜色沿用 Storm。注释的透明度在导出时会与编辑区背景混合成六位色值。
 
+## Starship
+
+[下载 Starship 配色](extras/starship/tokyodarkplus.toml)。把 `palette = "tokyodarkplus"` 放在 `starship.toml` 的顶层（现有 `palette` 键可以直接替换），再合并 `[palettes.tokyodarkplus]` 配色表。保留你自己的提示符布局和模块设置。
+
+现有样式里使用 `blue`、`green` 等颜色名的部分会采用新色表。手动指定的十六进制色值会按原值显示。需要时可以在模块的 `style` 里引用 `accent`、`success` 或 `error` 等语义色。Starship 提示符之外的底色由终端主题负责。
+
+改完配色源后，运行 `./scripts/build --personal starship` 重新生成。
+
 ## Codex CLI 和 ChatGPT 桌面端
 
 | 客户端 | 主题文件 | 使用方式 |
